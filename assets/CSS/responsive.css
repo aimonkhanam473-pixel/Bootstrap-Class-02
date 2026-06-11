@@ -1,0 +1,9 @@
+@media (min-width: 768px) {
+    #navbar-toggler{
+        cursor: pointer;
+        border: none;
+    }
+    .collapse navbar-collapse{
+        max-width:80% !important;
+    }
+}
